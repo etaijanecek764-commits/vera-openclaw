@@ -1,0 +1,29 @@
+# 敏感文件
+.openclaw/
+credentials/
+devices/
+logs/
+media/inbound/
+memory/
+memory-*/
+cron/
+tasks/
+state/
+canvas/
+extensions/
+completions/
+
+# 临时文件
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# 备份
+*.bak
+*.bak.*
+
+# 秘钥信息（万一漏掉）
+*.pem
+*.key
+.clawhub/

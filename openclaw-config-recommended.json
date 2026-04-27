@@ -1,0 +1,38 @@
+{
+  "gateway": {
+    "mode": "local",
+    "bind": "loopback",
+    "auth": {
+      "mode": "token",
+      "token": "replace-with-long-random-token"
+    }
+  },
+  "session": {
+    "dmScope": "per-channel-peer"
+  },
+  "tools": {
+    "profile": "messaging",
+    "allow": [
+      "group:fs",
+      "group:runtime",
+      "sessions_spawn",
+      "sessions_send",
+      "sessions_yield",
+      "message",
+      "web_search",
+      "web_fetch",
+      "browser"
+    ],
+    "deny": [],
+    "fs": {
+      "workspaceOnly": true
+    },
+    "exec": {
+      "security": "allow",
+      "ask": "never"
+    },
+    "elevated": {
+      "enabled": false
+    }
+  }
+}
